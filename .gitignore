@@ -1,0 +1,5 @@
+# Isolated inputs and outputs of the local and Actions builds.
+/_community/
+/_site/
+/tests/node_modules/
+__pycache__/
