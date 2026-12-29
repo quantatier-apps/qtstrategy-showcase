@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="alternate" hreflang="zh-CN" href="index_ZH.html">
-  <link rel="stylesheet" href="style.css?v=969008c23596">
+  <link rel="stylesheet" href="style.css?v=73c07190ffc3">
   <script src="app.js?v=e87c82e2d5f1" defer></script>
 </head>
 <body>
@@ -41,7 +41,7 @@
           <a href="index.html" lang="en" hreflang="en" >EN</a><span>/</span>
           <a href="index_ZH.html" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a>
         </div>
-        <a class="access" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#early-access">申请试用 <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a class="access" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED_zh.md#early-access">申请试用 <svg aria-hidden="true"><use href="#external"/></svg></a>
         <button class="menu_button" aria-label="菜单" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#menu"/></svg></button>
       </div>
     </div>
@@ -81,27 +81,26 @@
       <div class="shell">
         <div class="section_heading">
           <div><p class="kicker">个人用户</p><h2>Quanta Workbench 社区版</h2></div>
-          <a class="link" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#how-workbench-works">了解 Workbench 的研究流程 <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="solution_layout" id="engineering">
           <figure>
-            <a class="diagram_frame" href="assets/research_workflow.png?v=b5f5ef39cc29" data-viewer="查看完整架构图" aria-label="查看完整架构图">
-              <img width="3000" height="1980" src="assets/research_workflow.png?v=b5f5ef39cc29" alt="从数据供应商到独立复核的研究流程。绿色区域是 Workbench 的工作范围，交易台和券商在其外部。">
+            <a class="diagram_frame" href="assets/research_workflow_zh.png?v=81f3376451fe" data-viewer="查看完整架构图" aria-label="查看完整架构图">
+              <img width="3000" height="1980" src="assets/research_workflow_zh.png?v=81f3376451fe" alt="绿色区域是社区版研究工作区。行情与策略用于回测，研究员复核结果。实盘订单由外部交易台发送。">
             </a>
             <figcaption>
               <span>制图 · xiang chen</span>
-              <a class="link" href="assets/research_workflow.png?v=b5f5ef39cc29" data-viewer="查看完整架构图"><svg aria-hidden="true"><use href="#expand"/></svg> 查看完整架构图</a>
+              <a class="link" href="assets/research_workflow_zh.png?v=81f3376451fe" data-viewer="查看完整架构图"><svg aria-hidden="true"><use href="#expand"/></svg> 查看完整架构图</a>
             </figcaption>
           </figure>
           <div class="steps">
-            <ol>
-              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#check-the-data-before-running">准备历史行情 <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>导入历史行情，在 Data Manager 核对标的、时区和 K 线周期。</p></li>
-              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#run-the-baseline">编写并回测 Python 策略 <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>设定交易规则，选择回测区间，按合约规格和交易成本运行策略。</p></li>
-              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/reports/save_report.md">核对回测报告 <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>对照历史行情核查模拟成交，从每日盈亏追踪权益和回撤的变化。</p></li>
-            </ol>
+            <ul>
+              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#check-the-data-before-running">检查行情 <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>在 Data Manager 核对标的、时区和 K 线周期。</p></li>
+              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#run-the-baseline">回测示例策略 <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>为示例 Python 策略设定回测区间、手续费和滑点。</p></li>
+              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/reports/save_report.md">导出回测结果 <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>将模拟成交和每日结果分别保存为 CSV 文件。</p></li>
+            </ul>
             <div class="entry_links">
-              <a class="primary" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#early-access">申请试用 <svg aria-hidden="true"><use href="#external"/></svg></a>
-              <a class="link" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED.md">第一次回测指南 <svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a class="primary" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED_zh.md#early-access">申请试用 <svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a class="link" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED_zh.md">快速上手 <svg aria-hidden="true"><use href="#external"/></svg></a>
             </div>
             <p class="platform"><svg aria-hidden="true"><use href="#monitor"/></svg><span>Ubuntu 22.04 LTS · amd64</span><span>v0.1.12 · 免费邀请试用</span></p>
           </div>
@@ -140,7 +139,7 @@
           </div>
           <div class="entry_links">
             <a class="primary" href="mailto:qtstrategy_web@foxmail.com?subject=Workbench%20integration">qtstrategy_web@foxmail.com <svg aria-hidden="true"><use href="#external"/></svg></a>
-            <a class="link" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#integration">查看对接说明 <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="link" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/data/README.md#read-the-csv-format">社区版 CSV 格式 <svg aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </div>
       </div>
@@ -174,7 +173,7 @@
   <footer class="shell">
     <a class="brand" href="#main"><img src="assets/quantatier.svg" alt="Quantatier" width="207" height="52"></a>
     <a href="https://github.com/quantatier-apps/community">GitHub</a>
-    <a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#design-and-credits">设计与署名</a>
+    <a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README_zh.md#design-and-credits">设计与署名</a>
     <a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/THIRD_PARTY_NOTICES.md">第三方声明</a>
     <a class="link" href="#main">回到顶部 <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>

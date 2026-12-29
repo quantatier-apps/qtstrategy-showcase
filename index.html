@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="alternate" hreflang="zh-CN" href="index_ZH.html">
-  <link rel="stylesheet" href="style.css?v=969008c23596">
+  <link rel="stylesheet" href="style.css?v=73c07190ffc3">
   <script src="app.js?v=e87c82e2d5f1" defer></script>
 </head>
 <body>
@@ -41,7 +41,7 @@
           <a href="index.html" lang="en" hreflang="en" aria-current="page">EN</a><span>/</span>
           <a href="index_ZH.html" lang="zh-CN" hreflang="zh-CN" >中文</a>
         </div>
-        <a class="access" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#early-access">Request access <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a class="access" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED.md#early-access">Request access <svg aria-hidden="true"><use href="#external"/></svg></a>
         <button class="menu_button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#menu"/></svg></button>
       </div>
     </div>
@@ -81,27 +81,26 @@
       <div class="shell">
         <div class="section_heading">
           <div><p class="kicker">For individuals</p><h2>Quanta Workbench Community</h2></div>
-          <a class="link" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#how-workbench-works">How Workbench Works <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="solution_layout" id="engineering">
           <figure>
-            <a class="diagram_frame" href="assets/research_workflow.png?v=b5f5ef39cc29" data-viewer="View full diagram" aria-label="View full diagram">
-              <img width="3000" height="1980" src="assets/research_workflow.png?v=b5f5ef39cc29" alt="Research workflow from data providers to independent review. The shaded area shows what runs in Workbench. The trading desk and broker are separate.">
+            <a class="diagram_frame" href="assets/research_workflow.png?v=b5f5ef39cc29" data-viewer="View full architecture" aria-label="View full architecture">
+              <img width="3000" height="1980" src="assets/research_workflow.png?v=b5f5ef39cc29" alt="Community runs research in the green workspace. Price files and strategy rules feed a backtest, and researchers review the results. A separate trading desk sends live orders.">
             </a>
             <figcaption>
               <span>Illustration by xiang chen</span>
-              <a class="link" href="assets/research_workflow.png?v=b5f5ef39cc29" data-viewer="View full diagram"><svg aria-hidden="true"><use href="#expand"/></svg> View full diagram</a>
+              <a class="link" href="assets/research_workflow.png?v=b5f5ef39cc29" data-viewer="View full architecture"><svg aria-hidden="true"><use href="#expand"/></svg> View full architecture</a>
             </figcaption>
           </figure>
           <div class="steps">
-            <ol>
-              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#check-the-data-before-running">Prepare market data <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>Import historical prices and check the instrument, time zone and bar interval in Data Manager.</p></li>
-              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#run-the-baseline">Backtest a Python strategy <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>Set your trading rules, choose the test period and run the strategy with your contract and cost assumptions.</p></li>
-              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/reports/save_report.md">Inspect the report <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>Check simulated fills against historical prices. Follow daily gains and losses through the equity curve and drawdown.</p></li>
-            </ol>
+            <ul>
+              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#check-the-data-before-running">Check the data <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>Verify the symbol, time zone and bar interval in Data Manager.</p></li>
+              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/one_fill.md#run-the-baseline">Run the sample strategy <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>Set the date range, commission and slippage for the Python example.</p></li>
+              <li><h3><a href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/user_guide/reports/save_report.md">Export the results <svg aria-hidden="true"><use href="#external"/></svg></a></h3><p>Save simulated trades and daily results as separate CSV files.</p></li>
+            </ul>
             <div class="entry_links">
-              <a class="primary" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#early-access">Request access <svg aria-hidden="true"><use href="#external"/></svg></a>
-              <a class="link" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED.md">First backtest guide <svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a class="primary" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED.md#early-access">Request access <svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a class="link" href="https://github.com/quantatier-apps/community/blob/main/GETTING_STARTED.md">Getting Started <svg aria-hidden="true"><use href="#external"/></svg></a>
             </div>
             <p class="platform"><svg aria-hidden="true"><use href="#monitor"/></svg><span>Ubuntu 22.04 LTS · amd64</span><span>v0.1.12 · Free by invitation</span></p>
           </div>
@@ -140,7 +139,7 @@
           </div>
           <div class="entry_links">
             <a class="primary" href="mailto:qtstrategy_web@foxmail.com?subject=Workbench%20integration">qtstrategy_web@foxmail.com <svg aria-hidden="true"><use href="#external"/></svg></a>
-            <a class="link" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/README.md#integration">Integration requirements <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="link" href="https://github.com/quantatier-apps/community/blob/main/docs/workbench/data/README.md#read-the-csv-format">Community CSV formats <svg aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </div>
       </div>
